@@ -1,8 +1,7 @@
 {
   "name": "idiosynt",
   "owner": {
-    "name": "Zazuria Labs LLC",
-    "email": "support@idiosynt.com"
+    "name": "Zazuria Labs LLC"
   },
   "metadata": {
     "description": "Idiosynt: talk with your wits and convene your board from Claude."
