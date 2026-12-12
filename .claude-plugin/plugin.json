@@ -1,8 +1,8 @@
 {
   "name": "idiosynt",
   "displayName": "Idiosynt",
-  "version": "0.1.8",
-  "description": "Talk with your wits and convene your board from Claude. Your wits keep their own views and memory in your Idiosynt account; replies come back in their own words, attributed.",
+  "version": "0.1.9",
+  "description": "Talk with your wits, your AI employees, and convene your board from Claude. Your wits keep their own views and memory in your Idiosynt account. Their replies are written by another AI model, Anthropic's Claude, run by Zazuria Labs' Idiosynt service (or on your own provider key if you connect one), and come back in their own words, attributed.",
   "author": {
     "name": "Zazuria Labs LLC",
     "url": "https://www.idiosynt.com"
