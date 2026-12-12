@@ -61,7 +61,7 @@ At the start of a conversation where the person is working with their wits, you 
 
 If a reply comes back with a list of sources, show the list under the wit's reply, as returned.
 
-When a wit's reply points to a document (a link like `https://www.idiosynt.com/a/...`), read it with `read_artifact` and say which version and date you read.
+When a wit's reply points to a document (a link to a document in Idiosynt), read it with `read_artifact` and say which version and date you read.
 
 Call `rate_research` only when the person tells you, in their own words, whether a wit's research read was useful. Record their judgment, never yours.
 
