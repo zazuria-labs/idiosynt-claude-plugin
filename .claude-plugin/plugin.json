@@ -1,8 +1,8 @@
 {
   "name": "idiosynt",
   "displayName": "Idiosynt",
-  "version": "0.2.0",
-  "description": "Wits are AI employees who know and remember your business, and work independently and with you, wherever you choose to work. From Claude, ask a Wit for its judgment, let it lead research, hand it documents, get drafts, see the responsibilities it works on by itself, check what it remembers, or convene your board. Replies are written by another AI model, Anthropic's Claude, run by Zazuria Labs' Idiosynt service (or on your own provider key if you connect one), and come back in the Wit's own words, attributed.",
+  "version": "0.2.1",
+  "description": "Wits are AI employees who know and remember your business, and work independently and with you, wherever you choose to work. From Claude, ask a Wit for a second opinion before a decision, what to do first, or a review of your plan, pipeline, backlog or draft; let it lead research, hand it documents, get drafts, see the responsibilities it works on by itself, check what it remembers, work beside the tools you already use, or convene your board. Replies are written by another AI model, Anthropic's Claude, run by Zazuria Labs' Idiosynt service (or on your own provider key if you connect one), and come back in the Wit's own words, attributed.",
   "author": {
     "name": "Zazuria Labs LLC",
     "url": "https://www.idiosynt.com"
@@ -19,7 +19,11 @@
     "research",
     "drafting",
     "memory",
-    "boardroom"
+    "boardroom",
+    "second-opinion",
+    "decision-making",
+    "project-management",
+    "crm"
   ],
   "privacyPolicyUrl": "https://www.idiosynt.com/privacy"
 }

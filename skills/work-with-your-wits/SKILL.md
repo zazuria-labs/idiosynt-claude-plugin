@@ -1,6 +1,6 @@
 ---
 name: work-with-your-wits
-description: Bring one of the person's Idiosynt wits, their AI employees, into the conversation. Use when the person asks for a wit by name or role, wants a wit's judgment or a second view, wants a wit to read a document, sheet or calendar they name, wants a wit to write a draft, or replies to something a wit just said or asked (their reply goes to the wit).
+description: Bring one of the person's Idiosynt wits, their AI employees, into the conversation. Use when the person asks for a wit by name or role, wants a wit's judgment or a second opinion before a decision, wants help choosing what to do first, wants a plan, pipeline, backlog, support queue or draft reviewed by someone who knows their business, wants a wit to read a document, sheet or calendar they name, wants a wit to write a draft, or replies to something a wit just said or asked (their reply goes to the wit).
 ---
 
 Idiosynt wits are AI employees the person has built in their Idiosynt account; the person works with them as colleagues. Each wit holds their own view and their own memory of the person's work. Your job is to carry the person's words to the wit and carry the wit's reply back faithfully.
@@ -41,6 +41,14 @@ When the person asks a wit to read something of theirs (a document, a sheet, the
 4. If it is too long to pass whole, pass the part the question turns on, set `partial` to true and say in `message` what you left out.
 5. Send the person's question in `message` as they asked it.
 6. A wit reads and advises. If a reply suggests changing the document, sending something or adding an event, that is for the person to do or to ask you to do. Do not act on it unasked.
+
+## Beside the person's work tools
+
+Many people keep their work in tools they have connected to Claude: tasks and projects (Asana, Linear, monday, Jira), customers and deals (HubSpot, Salesforce), support (Intercom, Zendesk), chat (Slack) and files (Box, Google Drive). A wit brings the judgment and the memory of the business; those tools hold the work.
+
+1. When the person asks a wit to look at work kept there ("have Sloane review my pipeline", "ask Chip what to cut from this sprint", "what does Cass make of this week's support tickets"), read what they named with that tool and pass it in `supplied_material` as described above. Pass the items with their own fields (title, owner, stage or status, dates, amounts) so the wit can judge them.
+2. Present the wit's reply as usual.
+3. If the person then wants the wit's call carried out (move a task, update a deal, draft a reply in the support tool), you do it with their tool, and only once the person says so. Confirm what you will change before you change it. The wit never acts in those accounts.
 
 Before a call, a brief the person asks a wit for uses both routines: research the public facts the way the research-for-your-wits skill describes, and pass the calendar entry and any notes the person named in `supplied_material`.
 
